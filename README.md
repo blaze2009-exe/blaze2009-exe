@@ -75,6 +75,14 @@ Security-minded developer who treats every system as a puzzle with a fault line.
   <img src="https://streak-stats.demolab.com?user=blaze2009-exe&hide_border=true&background=0b0f14&border=1f2a37&ring=00ffa3&fire=ff6b6b&currStreakLabel=00ffa3&sideLabels=c9d1d9&dates=6b7f93&currStreakNum=e6edf3&sideNums=e6edf3&stroke=22d3ee" alt="GitHub streak" height="165" />
 </div>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blaze2009-exe/blaze2009-exe/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blaze2009-exe/blaze2009-exe/output/snake.svg" />
+    <img src="https://raw.githubusercontent.com/blaze2009-exe/blaze2009-exe/output/snake.svg" alt="Contribution snake" width="100%" />
+  </picture>
+</div>
+
 ---
 
 ## featured work
