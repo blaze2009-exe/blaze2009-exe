@@ -71,16 +71,8 @@ Security-minded developer who treats every system as a puzzle with a fault line.
 ## stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=blaze2009-exe&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0b0f14&title_color=00ffa3&icon_color=22d3ee&text_color=c9d1d9&border_radius=10" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=blaze2009-exe&layout=compact&hide_border=true&bg_color=0b0f14&title_color=00ffa3&text_color=c9d1d9&langs_count=8&border_radius=10" alt="Top languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=blaze2009-exe&hide_border=true&background=0b0f14&border=1f2a37&ring=00ffa3&fire=ff6b6b&currStreakLabel=00ffa3&sideLabels=c9d1d9&dates=6b7f93&currStreakNum=e6edf3&sideNums=e6edf3&stroke=22d3ee" alt="GitHub streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=blaze2009-exe&bg_color=0b0f14&color=c9d1d9&line=00ffa3&point=22d3ee&area=true&area_color=00ffa3&hide_border=true&custom_title=Contribution%20activity" alt="Activity graph" width="100%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=blaze2009-exe&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0b0f14&title_color=00ffa3&icon_color=22d3ee&text_color=c9d1d9&border_radius=10" alt="GitHub stats" height="165" />
+  <img src="https://streak-stats.demolab.com?user=blaze2009-exe&hide_border=true&background=0b0f14&border=1f2a37&ring=00ffa3&fire=ff6b6b&currStreakLabel=00ffa3&sideLabels=c9d1d9&dates=6b7f93&currStreakNum=e6edf3&sideNums=e6edf3&stroke=22d3ee" alt="GitHub streak" height="165" />
 </div>
 
 ---
