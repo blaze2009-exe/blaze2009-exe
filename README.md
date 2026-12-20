@@ -89,9 +89,8 @@ Security-minded developer who treats every system as a puzzle with a fault line.
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| [**OBSIDIAN-AC**](https://github.com/blaze2009-exe/OBSIDIAN-AC) | OBSIDIAN V3 forensic screenshare anticheat — manual review tooling for competitive integrity. | Python · Supabase |
 | [**ring-sentry**](https://github.com/blaze2009-exe/ring-sentry) | Anticheat focused on inspecting kernel rings and spotting tampering at the ring boundary. | Python |
-| [**BLAZE-X-CAPCHA-backend**](https://github.com/blaze2009-exe/BLAZE-X-CAPCHA-backend) | Backend service for a CAPTCHA pipeline — challenge issuance and verification. | Python |
+| [**Shark-AntiCheat**](https://github.com/blaze2009-exe/Shark-AntiCheat) | Standalone Windows anticheat client built for competitive integrity checks. | Windows |
 | [**Slobos-AFK-Aternos-Bot**](https://github.com/blaze2009-exe/Slobos-AFK-Aternos-Bot) | Mineflayer bot that keeps an Aternos server online around the clock for small SMPs. | JavaScript |
 
 ---
