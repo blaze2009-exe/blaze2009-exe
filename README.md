@@ -1,7 +1,7 @@
 <!-- BLAZE — profile README. Repo: blaze2009-exe/blaze2009-exe -->
 
 <div align="center">
-  <img src="./assets/banner.svg?v=2" alt="Terminal banner — BLAZE, ethical hacker and developer" width="100%" />
+  <img src="./assets/banner-v2.svg" alt="Terminal banner — BLAZE, ethical hacker and developer" width="100%" />
 </div>
 
 <div align="center">
